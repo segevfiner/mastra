@@ -72,10 +72,10 @@ export class HarnessCompat<TState = {}> extends HarnessLegacy<TState> {
     }
 
     if (session) {
-      if (typeof currentModelId === 'string') {
+      if (typeof currentModelId === 'string' && currentModelId) {
         session.setModelId(currentModelId);
       }
-      if (typeof modeId === 'string' && modeId !== session.getMode().id) {
+      if (typeof modeId === 'string' && modeId && modeId !== session.getMode().id) {
         await this.switchMode({ modeId });
       }
     }
