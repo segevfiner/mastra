@@ -152,5 +152,8 @@
     "@mastra/s3": "0.5.1",
     "@mastra/vercel": "0.2.0"
   },
-  "changesets": []
+  "changesets": [
+    "green-birds-knock",
+    "petite-bees-dress"
+  ]
 }

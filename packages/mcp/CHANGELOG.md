@@ -1,5 +1,11 @@
 # @mastra/mcp
 
+## 1.9.2-alpha.0
+
+### Patch Changes
+
+- Fixed flaky MCP server tests by replacing real weather API calls with deterministic mock tool ([#17572](https://github.com/mastra-ai/mastra/pull/17572))
+
 ## 1.9.1
 
 ### Patch Changes

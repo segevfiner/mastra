@@ -1,5 +1,12 @@
 # mastracode
 
+## 0.22.3-alpha.0
+
+### Patch Changes
+
+- Updated dependencies [[`75adfb8`](https://github.com/mastra-ai/mastra/commit/75adfb81e3fca1fe8dc9ab382bed7b714854ba4f)]:
+  - @mastra/mcp@1.9.2-alpha.0
+
 ## 0.22.2
 
 ### Patch Changes
