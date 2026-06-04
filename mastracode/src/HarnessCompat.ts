@@ -108,7 +108,8 @@ export class HarnessCompat<TState = {}> extends HarnessLegacy<TState> {
   }
 
   async switchThread({ threadId }: { threadId: string }): Promise<void> {
-    const currentModelId = (this.getState() as SessionStateFields).currentModelId;
+    const hadSession = this.#session !== undefined;
+    const currentModelId = hadSession ? (this.getState() as SessionStateFields).currentModelId : undefined;
 
     const session = await this.#harnessV1.session({
       threadId,
